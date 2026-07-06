@@ -1,0 +1,27 @@
+# Секреты и ключи — никогда в git
+.env
+.env.local
+.env.*.local
+*.ppk
+*.pem
+private.ppk
+france-vps
+france-vps-openssh
+translate-call/public
+
+# Зависимости и сборки
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Логи и ОС
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
